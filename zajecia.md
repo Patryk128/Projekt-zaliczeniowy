@@ -14,3 +14,5 @@ jeszcze inny tekst
 <pre>fragment kodu</pre>
 
 [tekst linku](https://portal.wsb.pl/group/warszawa)
+
+![opis](nazwa_pliku.jpg)
