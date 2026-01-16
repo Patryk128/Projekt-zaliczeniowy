@@ -1,7 +1,8 @@
-graph LR
-subgraph Client [Warstwa Klienta]
-User["Użytkownik<br>(Przeglądarka Web)"]
-end
+```mermaid
+graph TD
+    subgraph Client [Warstwa Klienta]
+        User["Użytkownik<br>(Przeglądarka Web)"]
+    end
 
     subgraph Frontend [Aplikacja Frontend]
         App["React / Vue.js<br>Interfejs i Wyszukiwanie"]
@@ -17,3 +18,4 @@ end
     App --> Auth
     App --> DB
     App --> Func
+```
